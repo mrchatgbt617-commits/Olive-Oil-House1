@@ -1,15 +1,4 @@
 <!DOCTYPE html>
-<!--
-  README السريع للمشروع "زيتان | Zaytan"
-  --------------------------------------
-  كيفية تعديل الصورة الرئيسية:
-    - استبدل المسار داخل قسم HERO في وسم <section class="hero"> (السطر مع background-image أو <img>) بصورة جديدة داخل assets/images.
-  
-  كيفية تغيير السعر:
-    - غيّر قيمة PRICE_DEFAULT داخل main.js، وسيتم تحديث السعر في أقسام المنتج والشريط الثابت.
-
-  كيفية تعديل نصوص القسم الرئيسي:
-    - عدّل العناوين والفقرات داخل الأقسام (مثلاً: <!-- HERO -->)
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
@@ -54,12 +43,12 @@
         <p class="section__intro">من البذرة إلى القارورة، نسرد لك مراحل إنتاج زيتنا بخطوات واضحة وشفافة.</p>
         <div class="timeline">
           <article class="timeline__step" aria-label="مرحلة الزراعة" data-en="Cultivation">
-            <img src="/assets/images/hero.jpg" alt="حقل زيتون" loading="lazy">
+            <img src="yupp-generated-image-821555.jpg" alt="حقل زيتون" loading="lazy">
             <h3>1. الزراعة</h3>
             <p>نزرع الأشجار في تربة شمال سيناء الغنية، ونرعاها بمياه نقية وأساليب زراعة مستدامة.</p>
           </article>
           <article class="timeline__step" aria-label="مرحلة العصر البارد" data-en="Cold Pressing">
-            <img src="/assets/images/product.jpg" alt="معصرة زيتون" loading="lazy">
+            <img src="yupp-generated-image-332119.png" alt="معصرة زيتون" loading="lazy">
             <h3>2. العصر البارد</h3>
             <p>يُعصر الزيت على البارد للحفاظ على كل قطرة من النكهة والقيمة الغذائية.</p>
           </article>
@@ -102,22 +91,48 @@
         </div>
       </div>
     </section>
+     <section class="product section" id="product">
+      <div class="container product__grid fade-in">
+        <div class="product__media">
+          <figure class="product__image">
+            <img src="yupp-generated-image-683959.jpg" alt="زجاجة زيت زيتون زيتان" loading="lazy" class="tilt">
+            <figcaption class="roo">زجاجة زجاجية شفافة سعة لتر  1000 ml</figcaption>
+          </figure>
+        </div>
+        <div class="product__details">
+          <h2 class="section__title">زيت الزيتون البكر الممتاز</h2>
+          <p class="product__description">زيت غني بطعم الفاكهة، مع نكهة خفيفة من الأعشاب البرية ولمسة نهائية فلفلية. محمل بالدهون الصحية ومضادات الأكسدة الطبيعية.</p>
+
+          <ul class="product__highlights">
+            <li><span aria-hidden="true">🌿</span> غني بالبوليفينولات الطبيعية</li>
+            <li><span aria-hidden="true">💪</span> يدعم صحة القلب بفضل الأحماض الدهنية الأحادية</li>
+            <li><span aria-hidden="true">🔥</span> مثالي للطهي البارد والسلطات والمخبوزات</li>
+          </ul>
+
+          <p class="product__price" aria-live="polite"><strong id="productPrice">250 جنيه / لتر</strong></p>
+
+          <div class="product__actions">
+            <button class="btn btn--secondary" data-action="add-cart" aria-label="أضف المنتج إلى السلة">أضف للسلة</button>
+            <button class="btn btn--primary" data-action="buy-now" aria-label="اشتر الآن">اشترِ الآن</button>
+          </div>
+
+          <p class="product__note">* السعر يشمل التوصيل .</p>
+        </div>
+      </div>
+    </section>
 
     <!-- SOURCE & MAP -->
     <section class="source section fade-in" id="source">
       <div class="container source__grid">
         <div>
           <h2 class="section__title">منبعنا</h2>
-          <p>شمال سيناء، حيث الشمس الذهبية والرطوبة المتوازنة تمنح ثمار الزيتون مذاقًا فريدًا.</p>
-          <ul class="source__facts">
-            <li>💧 ري طبيعي من الآبار العميقة</li>
-            <li>🌞 إشراق يومي يعزز جودة الزيت</li>
-            <li>🌱 زراعة خالية من المبيدات الكيميائية</li>
-          </ul>
+          <h3>شمال سيناء، حيث الشمس الذهبية والرطوبة المتوازنة تمنح ثمار الزيتون مذاقًا فريدًا.</h3>
+          <p>  تتميز منطقة شمال سيناء بمناخها المتوسطي المثالي وتربتها الجيرية الغنية بالمعادن،
+                        مما يمنح زيتوننا نكهة فريدة ومميزة. أشجارنا تُروى بمياه طبيعية نقية وتنمو
+                        في بيئة صحية بعيدة عن التلوث.</p>
         </div>
         <figure class="source__map">
-          <img src="/assets/images/map.jpg" alt="خريطة توضح شمال سيناء في مصر" loading="lazy">
-          <figcaption>موقع بساتين الزيتون في شمال سيناء</figcaption>
+          <img src="North_Sinai_with_names.png" alt="خريطة توضح شمال سيناء في مصر" loading="lazy">
         </figure>
       </div>
     </section>
@@ -128,15 +143,21 @@
         <h2 class="section__title">آراء عملائنا</h2>
         <div class="testimonials__grid">
           <blockquote class="testimonial">
-            <p>"أستخدم دار الزيت في كل وجباتي، الطعم رائع والجودة لا تقارن!"</p>
+            <p                   >  "زيت رائع بصراحة! الطعم طبيعي جدًا وفيه نكهة الزيتون الأصلية. 
+                        استخدمته في السلطة وعلى الجبنة البيضا والطعم ممتاز. التوصيل كان سريع 
+                        والتغليف محترم. انصح بيه بشدة!"</p>
             <footer>— سلمى من العريش</footer>
           </blockquote>
           <blockquote class="testimonial">
-            <p>"توصيل سريع وزيت بطعم تراث سيناء الحقيقي. أشعر بالفرق في كل طبق."</p>
+            <p>"أول مرة أجرب زيت زيتون مصري بالجودة دي. اللون أخضر جميل والريحة 
+                        طبيعية، مش زي الأنواع المغشوشة. السعر كويس جدًا بالنسبة للجودة. 
+                        الحمد لله لقيت منتج محلي يستحق الثقة."x</p>
             <footer>— حسام من القاهرة</footer>
           </blockquote>
           <blockquote class="testimonial">
-            <p>"أوصي به لعملائي في المطعم. النكهة ثابتة والزيت نقي جدًا."</p>
+            <p>            "جربت أنواع كتير من زيت الزيتون المستورد، لكن دار الزيت فاجأني 
+                        بالجودة العالية. الطعم غني ومتوازن، والفوائد الصحية واضحة. 
+                        التعامل محترم والتوصيل في الميعاد بالظبط."</p>
             <footer>— الشيف ليلى</footer>
           </blockquote>
         </div>
